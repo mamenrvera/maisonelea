@@ -41,15 +41,17 @@ export function Navbar() {
             </a>
 
             <nav className="hidden items-center gap-8 lg:flex">
-              {restaurant.nav.map((item) => (
-                <a
-                  key={item.href}
-                  href={item.href}
-                  className="eyebrow text-stone-dark transition-colors duration-300 hover:text-ink"
-                >
-                  {item.label}
-                </a>
-              ))}
+              {restaurant.nav
+                .filter((item) => item.label !== "Reservas")
+                .map((item) => (
+                  <a
+                    key={item.href}
+                    href={item.href}
+                    className="eyebrow text-stone-dark transition-colors duration-300 hover:text-ink"
+                  >
+                    {item.label}
+                  </a>
+                ))}
             </nav>
 
             <div className="hidden lg:block">
