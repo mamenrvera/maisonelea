@@ -28,6 +28,24 @@ export function Contact() {
             </FadeIn>
 
             <FadeIn delay={0.4} className="mt-10">
+              <p className="text-xs font-light italic text-stone-dark">
+                Pulsa el botón del mapa para abrir la ubicación en Google Maps.
+              </p>
+            </FadeIn>
+          </div>
+
+          <div className="lg:col-span-7">
+            <div className="aspect-[4/3] w-full overflow-hidden border border-ink/10 bg-ivory">
+                <iframe
+                  title="Mapa MAISON ÉLÉA"
+                  src={`https://maps.google.com/maps?width=100%25&height=600&hl=es&q=${encodeURIComponent(c.mapQuery)}&ie=UTF8&t=&z=15&iwloc=B&output=embed`}
+                  className="h-full w-full"
+                  loading="eager"
+                  referrerPolicy="no-referrer-when-downgrade"
+                />
+              </div>
+
+            <div className="mt-6">
               <a
                 href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.mapQuery)}`}
                 target="_blank"
@@ -36,21 +54,7 @@ export function Contact() {
               >
                 Cómo llegar
               </a>
-            </FadeIn>
-          </div>
-
-          <div className="lg:col-span-7">
-            <FadeIn delay={0.2}>
-              <div className="aspect-[4/3] w-full overflow-hidden border border-ink/10 bg-ivory">
-                <iframe
-                  title="Mapa MAISON ÉLÉA"
-                  src={`https://www.google.com/maps?q=${encodeURIComponent(c.mapQuery)}&output=embed`}
-                  className="h-full w-full"
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                />
-              </div>
-            </FadeIn>
+            </div>
 
             <FadeIn delay={0.4} className="mt-10">
               <div className="border-t border-ink/15">

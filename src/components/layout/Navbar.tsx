@@ -104,15 +104,7 @@ export function Navbar() {
                 </motion.a>
               ))}
             </nav>
-            <div className="absolute bottom-10 left-5 right-5">
-              <a
-                href="#reservas"
-                onClick={() => setOpen(false)}
-                className="eyebrow block border border-warm-white/30 px-5 py-4 text-center text-warm-white transition-all hover:bg-warm-white hover:text-ink"
-              >
-                Reservar mesa
-              </a>
-            </div>
+
           </motion.div>
         )}
       </AnimatePresence>
